@@ -1,0 +1,386 @@
+/* Algemene body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #6f9cff;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Titel van de app */
+.pokemon-title {
+  font-family: Arial, sans-serif;
+  font-size: 3rem;
+  color: #ffff00;
+  text-shadow: 1px 2px 3px blue;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Navigatie container */
+.navigation {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.navigation a.detail {
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 12px;
+  transition: color 0.25s;
+}
+
+.navigation a.detail {
+  color: #0000ff;
+}
+
+.navigation a.detail:hover {
+  color: #ffff00;
+}
+
+.navigation a.detail:active {
+  color: #ffd900;
+}
+
+.navigation a.favorites {
+  cursor: pointer;
+  font-weight: bold;
+  color: #ffff00; 
+  text-decoration: none;
+  margin: 0 12px;
+  transition: color 0.25s;
+}
+
+.navigation a.favorites:hover {
+  color: #0000ff; 
+}
+
+.navigation a.favorites:active {
+  color: #5c5cff; 
+}
+
+/* Knoppen Home en Favorieten */
+.navigation a.home-favorieten {
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 12px;
+  transition: color 0.25s;
+  color: #ffff00;
+}
+
+.navigation a.home-favorieten:hover {
+  color: #0000ff;
+}
+
+.navigation a.home-favorieten:active {
+  color: #5c5cff;
+}
+
+
+/* Lijsttitel */
+.PokemonLijst {
+  text-align: center;
+  font-size: 2rem;
+  color: #ffff00;
+  margin-bottom: 20px;
+  text-shadow: 1px 2px 3px #0000ff;
+}
+
+/*kaarten*/
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Zorgt dat er automatisch zoveel kolommen komen als er ruimte is (min. 150px breed) */
+  gap: 20px;
+  max-width: 900px;
+  padding: 16px; 
+}
+
+
+/* Kaarten styling */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+}
+
+.card h3 {
+  margin: 0 0 8px; /* ruimte onderkant */
+  text-transform: capitalize;
+  color: #2a75bb;
+}
+
+/* Favorieten knop & detail knop */
+.card button,
+.PokemonInfo .btn {
+  background: #ffcb05;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #2a75bb;
+  transition: background 0.3s, color 0.3s; /* achtergrondkleur en tekstkleur veranderen */
+  margin: 4px;
+}
+
+.card button:hover,
+.PokemonInfo .btn:hover {
+  background: #ffd733;
+  color: #000;
+}
+
+/* Detailpagina */
+.PokemonInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 20px;
+}
+
+.PokemonInfo img {
+  width: 200px;
+  margin: 1em;
+}
+
+.pokedetail {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.pokedetailtitle {
+  margin-top: 0;
+  text-transform: capitalize;
+}
+
+.pokedetailimg {
+  display: block;
+  margin: 12px 0;
+}
+
+/* Pokémon lijst links (oude stijl) */
+.PokeListLink {
+  background: none;
+  border: none;
+  color: #ffff00;
+  cursor: pointer;
+  font-size: 1rem;
+  text-transform: capitalize;
+  transition: color 0.3s;
+  text-decoration: none;
+}
+
+.PokeListLink:hover {
+  color: #ffcb05;
+  text-decoration: none;
+}
+
+.PokeListLink.active {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+.favorite-text {
+  text-align: center;
+}
+
+/* === TEAMS PAGE === */
+.teams-container {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.team-create input {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+}
+
+.team-create button {
+  margin-left: 10px;
+  background: #ffcb05;
+  color: #2a75bb;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.team-select select {
+  padding: 6px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.pokemon-picker {
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  color: #222;
+  margin-top: 20px;
+}
+
+.pokemon-picker h3 {
+  color: #2a75bb;
+}
+
+.pokemon-picker input {
+  padding: 6px;
+  width: 80%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.pokemon-list {
+  max-height: 300px;
+  overflow-y: auto; /* Scrollbaar als lijst te lang is */
+  margin-top: 10px;
+  text-align: left;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.pokemon-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.pokemon-item span {
+  text-transform: capitalize;
+}
+
+.pokemon-item button {
+  background: #ffcb05;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+  color: #2a75bb;
+  font-weight: bold;
+}
+
+.pokemon-item button:hover {
+  background: #ffd733;
+  color: #000;
+}
+
+.pagination {
+  margin-top: 15px;
+}
+
+.pagination button {
+  background: #2a75bb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  margin: 0 6px;
+}
+
+.team-card {
+  background: white;
+  color: #333;
+  border-radius: 12px;
+  margin: 12px auto;
+  padding: 12px;
+}
+
+.team-card button {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.team-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.team-card li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+}
+
+.team-card li span {
+  text-transform: capitalize;
+}
+
+.team-card li button {
+  background: #2a75bb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+
+
+/* 953px, 3 */
+@media (max-width: 953px) {
+  .pokemon-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 768px, 2 */
+@media (max-width: 700px) {
+  .pokemon-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+/* 600px, 1 */
+@media (max-width: 600px) {
+  .pokemon-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 800px) {
+  .pokemon-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
